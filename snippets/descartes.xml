@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+ <!-- DescartesOS Forks -->
+ <remove-project name="platform/frameworks/base" />
+  <project path="frameworks_base" name="frameworks/base" remote="descartes" />
+</manifest>

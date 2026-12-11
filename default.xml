@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+  <remote  name="lineage"
+           fetch=".."
+           review="https://github.com/LineageOS" />
+
+  <remote  name="descartes"
+           fetch=".."
+           review="https://github.com/Descartes-QPR2" />
+
   <remote  name="aosp"
            fetch=".."
            review="https://android-review.googlesource.com/" />
