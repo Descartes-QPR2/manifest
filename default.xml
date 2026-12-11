@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote  name="lineage"
-           fetch=".."
+           fetch="https://github.com/LineageOS/"
+           revision="refs/heads/lineage-24.0"
            review="https://github.com/LineageOS" />
+
+  <remote  name="lineage-qcom"
+           fetch="https://github.com/"
+           revision="refs/heads/lineage-24.0" />
 
   <remote  name="descartes"
            fetch=".."

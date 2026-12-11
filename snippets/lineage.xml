@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
  <!-- LineageOS Apps -->
+ <remove-project name="platform/packages/apps/Calendar" />
  <remove-project name="platform/packages/apps/DeskClock" />
   <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="lineage" />
   <project path="packages/apps/Backgrounds" name="android_packages_apps_Backgrounds" remote="lineage" />
@@ -12,4 +13,10 @@
   <project path="packages/apps/Jelly" name="android_packages_apps_Jelly" remote="lineage" />
   <project path="packages/apps/Recorder" name="android_packages_apps_Recorder" remote="lineage" />
   <project path="packages/apps/Twelve" name="android_packages_apps_Twelve" remote="lineage" />
+  <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lineage" />
+ <!-- QPR2 adapted -->
+  <project path="hardware/google/pixel" name="PixelOS-AOSP/android_hardware_google_pixel" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/lineage/compat" name="PixelOS-External/android_hardware_lineage_compat" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/lineage/interfaces" name="PixelOS-External/android_hardware_lineage_interfaces" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="packages/resources/devicesettings" name="PixelOS-External/android_packages_resources_devicesettings" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
 </manifest>
