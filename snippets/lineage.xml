@@ -19,4 +19,7 @@
   <project path="hardware/lineage/compat" name="PixelOS-External/android_hardware_lineage_compat" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
   <project path="hardware/lineage/interfaces" name="PixelOS-External/android_hardware_lineage_interfaces" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
   <project path="packages/resources/devicesettings" name="PixelOS-External/android_packages_resources_devicesettings" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+ <!-- Kernel build tools -->
+  <project path="prebuilts/kernel-build-tools" name="kernel/prebuilts/build-tools" remote="aosp-kernel" revision="main-kernel-2025" clone-depth="1" />
+  <project path="prebuilts/tools-lineage" name="android_prebuilts_tools-lineage" remote="lineage" clone-depth="1" />
 </manifest>
