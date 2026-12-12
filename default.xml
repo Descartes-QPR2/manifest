@@ -13,7 +13,8 @@
            revision="refs/heads/lineage-24.0" />
 
   <remote  name="descartes"
-           fetch=".."
+           fetch="https://github.com/Descartes-QPR2/"
+           revision="refs/heads/17.2"
            review="https://github.com/Descartes-QPR2" />
 
   <remote  name="aosp"
