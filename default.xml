@@ -1137,4 +1137,5 @@
   <!-- END open-source projects -->
   <include name="snippets/lineage.xml" />
   <include name="snippets/qcom.xml" />
+  <include name="snippets/descartes.xml" />
 </manifest>

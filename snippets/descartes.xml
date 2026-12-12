@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
- <!-- DescartesOS Forks -->
+ <!-- DescartesOS AOSP-path forks (pinned so repo sync keeps them) -->
  <remove-project name="platform/frameworks/base" />
-  <project path="frameworks_base" name="frameworks/base" remote="descartes" />
+ <remove-project name="platform/build" />
+ <remove-project name="platform/build/soong" />
+ <remove-project name="platform/system/core" />
+ <remove-project name="platform/system/sepolicy" />
+ <remove-project name="platform/frameworks/native" />
+ <remove-project name="platform/packages/apps/Settings" />
+  <project path="frameworks/base" name="frameworks_base" remote="descartes" revision="refs/heads/17.2" />
+  <project path="build/make" name="android_build" remote="descartes" revision="refs/heads/17.2" />
+  <project path="build/soong" name="android_build_soong" remote="descartes" revision="refs/heads/17.2" />
+  <project path="system/core" name="android_system_core" remote="descartes" revision="refs/heads/17.2" />
+  <project path="system/sepolicy" name="android_system_sepolicy" remote="descartes" revision="refs/heads/17.2" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="descartes" revision="refs/heads/17.2" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="descartes" revision="refs/heads/17.2" />
 </manifest>
