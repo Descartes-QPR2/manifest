@@ -14,12 +14,13 @@
   <project path="packages/apps/Recorder" name="android_packages_apps_Recorder" remote="lineage" />
   <project path="packages/apps/Twelve" name="android_packages_apps_Twelve" remote="lineage" />
   <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lineage" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="descartes" revision="refs/heads/17.2" />
  <!-- QPR2 adapted -->
-  <project path="hardware/google/pixel" name="PixelOS-AOSP/android_hardware_google_pixel" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
-  <project path="hardware/lineage/compat" name="PixelOS-External/android_hardware_lineage_compat" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
-  <project path="hardware/lineage/interfaces" name="PixelOS-External/android_hardware_lineage_interfaces" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
-  <project path="packages/apps/EuiccPolicy" name="PixelOS-External/android_packages_apps_EuiccPolicy" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
-  <project path="packages/resources/devicesettings" name="PixelOS-External/android_packages_resources_devicesettings" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/google/pixel" name="Descartes-QPR2/android_hardware_google_pixel" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/lineage/compat" name="Descartes-QPR2/android_hardware_lineage_compat" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="hardware/lineage/interfaces" name="Descartes-QPR2/android_hardware_lineage_interfaces" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="packages/apps/EuiccPolicy" name="Descartes-QPR2/android_packages_apps_EuiccPolicy" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
+  <project path="packages/resources/devicesettings" name="Descartes-QPR2/android_packages_resources_devicesettings" remote="lineage-qcom" revision="refs/heads/seventeen-qpr2" />
  <!-- Kernel build tools -->
   <project path="prebuilts/kernel-build-tools" name="kernel/prebuilts/build-tools" remote="aosp-kernel" revision="main-kernel-2025" clone-depth="1" />
   <project path="prebuilts/tools-lineage" name="android_prebuilts_tools-lineage" remote="lineage" clone-depth="1" />
