@@ -18,7 +18,7 @@
            review="https://github.com/Descartes-QPR2" />
 
   <remote  name="aosp"
-           fetch=".."
+           fetch="https://android.googlesource.com"
            review="https://android-review.googlesource.com/" />
   <default revision="refs/tags/android-17.0.0_r2"
            remote="aosp"
